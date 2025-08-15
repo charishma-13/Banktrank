@@ -1,0 +1,8 @@
+pyspark==3.4.1
+boto3==1.28.35
+psycopg2-binary==2.9.7
+pandas==2.0.3
+gdown==4.7.1
+python-dotenv==1.0.0
+pytz==2023.3
+numpy==1.24.3
